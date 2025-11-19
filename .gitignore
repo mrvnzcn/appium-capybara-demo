@@ -1,0 +1,26 @@
+@'
+# Ruby / Bundler
+/.bundle/
+/vendor/
+*.gem
+Gemfile.lock
+
+# RSpec
+/coverage/
+/tmp/
+
+# Appium & Logs
+appium.log
+*.trace
+*.log
+
+# Android / APK
+app/*.apk
+
+# Node (olası)
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+'@ | Out-File -Encoding UTF8 .gitignore
